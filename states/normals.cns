@@ -3880,7 +3880,7 @@ trigger1 = Time >= 6
 value = 0
 ctrl = 1
 ;---------------------------------------------------------------------------
-; Air Taunts
+; Air Taunt
 [Statedef 930]
 type = A
 movetype = I
@@ -3959,12 +3959,3 @@ type = ChangeState
 trigger1 = AnimTime = 0
 value = 50
 ctrl = 1
-
-[State 0, AngleDraw] ;TEMP CAUSE NO SPRITES
-type = AngleDraw
-trigger1 = anim = 930 && Time >= 0 && Time < 21
-;value = 1
-scale = 2,2
-ignorehitpause = 1
-persistent = 1
-
