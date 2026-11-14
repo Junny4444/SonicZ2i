@@ -633,8 +633,37 @@ ctrl = 0
 type = ChangeState
 trigger1 = var(26) >= 7
 trigger2 = time >= 90
-value = 2216
+value = 2201
 ctrl = 0
+
+
+;Sonic Wind Lvl 2 Skid
+[StateDef 2201]   
+type = S          
+movetype = I     
+physics = S      
+anim = 1105          
+
+
+[State 0, Remove Boost FX]
+type = RemoveExplod
+trigger1 = !time
+id = 2207
+ignorehitpause = 1
+
+
+[State 0, Skid]
+type = PlaySnd
+trigger1 = 1
+value = S5,9
+persistent = 0
+
+
+[State 0, ChangeState]
+type = ChangeState
+trigger1 = time >= 40
+value = 0 
+ctrl = 1
 
 
 ;Sonic Wind Lvl 2 Followup

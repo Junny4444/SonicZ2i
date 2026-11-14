@@ -1118,7 +1118,7 @@ movetype= A
 physics = N
 ;velset = 0,0
 ctrl = 0
-anim = 1101
+anim = 1103
 sprpriority = 2
 
 [State 0, Reset Bits]
@@ -1169,7 +1169,7 @@ value = 1
 type = PalFX
 trigger1 = 1
 add = 40, 30, -40
-time=1
+time = 1
 ignorehitpause = 1
 
 
