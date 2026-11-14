@@ -3887,21 +3887,8 @@ movetype = I
 physics = A
 ctrl = 0
 anim = 930 
+velset = vel x,cond(vel y > 0,0.5,vel y - 1)
 sprpriority = 2
-
-[State 0, Veladd]
-type = VelSet
-triggerall = vel y < -6.2
-trigger1 = Time = 0
-y = -7
-ignorehitpause = 1
-
-[State 0, Veladd]
-type = Veladd
-triggerall = vel y > -6.2
-trigger1 = Time = 0
-y = -3
-ignorehitpause = 1
 
 [State 0, Set Air Taunt Limiter]
 type = Null
@@ -3917,8 +3904,6 @@ triggerall = p2movetype != H
 triggerall = var(51) = 1
 trigger1 = Time = 1 && var(52) <= cond(!var(49),575,590)
 var(52) = cond(!var(49),25,10)
-;ignorehitpause = 
-;persistent = 
 
 [State 0, VarSet] 
 type = VarSet
@@ -3926,8 +3911,6 @@ triggerall = p2movetype != H
 triggerall = var(51) = 1
 trigger1 = Time = 1 && var(52) > cond(!var(49),575,590)
 var(52) = 600
-;ignorehitpause = 
-;persistent = 
 
 
 [State 0, VarAdd] 
