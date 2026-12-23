@@ -507,21 +507,35 @@ supermovetime = 9999
 scale = 1.5,1.5
 ownpal = 1
 
-[State 0, Boost FX]
+[State 0, Boost FX 1]
 type = Explod
 triggerall = animelem = 4
 trigger1 = !Numexplod(2207)
 anim = 2207
 ID = 2207
-pos = 0,20
+pos = 0,-40
 postype = P1  ;P2, Front, Back, Left, Right
 persistent = 0
-scale = 2,2
+bindtime = -1
+sprpriority = 1
+removeongethit = 1
+removetime = -1
+ownpal = 1
+
+
+[State 0, Boost FX 2]
+type = Explod
+triggerall = animelem = 4
+trigger1 = !Numexplod(2207000)
+anim = 2207000
+ID = 2207000
+pos = 0,-40
+postype = P1  ;P2, Front, Back, Left, Right
+persistent = 0
 bindtime = -1
 sprpriority = 3
 removeongethit = 1
 removetime = -1
-trans = add
 ownpal = 1
 
 
@@ -651,6 +665,12 @@ trigger1 = !time
 id = 2207
 ignorehitpause = 1
 
+[State 0, Remove Boost FX 2]
+type = RemoveExplod
+trigger1 = !time
+id = 2207000
+ignorehitpause = 1
+
 
 [State 0, Skid]
 type = PlaySnd
@@ -708,6 +728,13 @@ trigger1 = 1
 id = 2207
 persistent = 0
 
+
+[State 0, Remove Boost 2]
+type = RemoveExplod
+trigger1 = 1
+id = 2207000
+ignorehitpause = 1
+persistent = 0
 
 [State Spawn Screenbound 1]
 type = Helper

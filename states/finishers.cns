@@ -1313,14 +1313,14 @@ type = Explod
 trigger1 = AnimElem = 14
 anim = 1501
 ID = 150100000
-pos = 5,-46
+pos = 5,-20
 postype = P1 
 facing = 1
 bindtime = -1
 removetime = -1
 supermovetime = 0
 pausemovetime = 0
-scale = 1.8,1.8
+;scale = 1.8,1.8
 ignorehitpause = 0
 sprpriority = 0
 ontop = 1

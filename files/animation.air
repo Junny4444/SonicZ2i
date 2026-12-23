@@ -3806,13 +3806,20 @@ LoopStart
 LoopStart
 11,3, 0,0, 3
 
-; Sonic Wind Boost FX
+; Sonic Wind Boost FX Underlay
 [Begin Action 2207]
 LoopStart
-2205,0, 0,0, 3, H
-2205,1, 0,0, 3, H
-2205,2, 0,0, 3, H
-2205,3, 0,0, 3, H
+2205,0, 0,0, 3
+2205,1, 0,0, 3
+2205,2, 0,0, 3
+2205,3, 0,0, 3
+
+; Sonic Wind Boost FX Overlay
+[Begin Action 2207000]
+2205,4, 0,0, 3
+2205,5, 0,0, 3
+2205,6, 0,0, 3
+2205,7, 0,0, 3
 
 ; Sonic Wind Inital Boost FX
 [Begin Action 2208]
